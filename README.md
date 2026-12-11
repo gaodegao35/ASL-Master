@@ -39,4 +39,4 @@ Open http://localhost:3000 and allow camera access.
 
 ## Author
 
-Designed and built by [Gaode Gao](https://github.com/gaodegao35) as a Carnegie Mellon University course project.
+Designed and built by [Gaode Gao](https://github.com/gaodegao35) with one teammate, as a Carnegie Mellon University course project. Selected for AIED 2026 Interactive Events. [Demo video](https://youtu.be/VqzE5uIV014).
